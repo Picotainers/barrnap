@@ -1,5 +1,5 @@
 # barrnap
-Small, distroless-when-possible container for `barrnap`.
+Small compatibility-focused container for `barrnap`.
 
 ## how to use
 ```bash

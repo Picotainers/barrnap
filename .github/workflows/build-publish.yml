@@ -1,4 +1,4 @@
-name: Build and Publish Distroless barrnap
+name: Build and Publish barrnap
 
 on:
   push:
