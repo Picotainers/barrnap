@@ -1,7 +1,12 @@
 # barrnap
-Small compatibility-focused container for `barrnap`.
+Container image for Barrnap built from source.
 
-## how to use
+## Quick Usage
+
 ```bash
-docker run --rm -v "$(pwd):/data" picotainers/barrnap:latest --help
+# Pull the image
+docker pull docker.io/picotainers/barrnap:latest
+
+# Run the tool
+docker run --rm docker.io/picotainers/barrnap:latest barrnap --help
 ```
